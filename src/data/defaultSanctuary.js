@@ -18,7 +18,7 @@ export const DEFAULT_SANCTUARY = {
       'این فضا فقط برای فاطمه ساخته شده؛ از همان شبی که برای اولین بار دیدمت در ۷ مهر، تا انتظارِ شیرینِ ۳۰ دی و تمامِ ۲۲ اردیبهشت‌هایی که کنار هم جشن می‌گیریم.'
   },
   telegram: {
-    botToken: '',
+    botToken: '9122018613:AAFigXWxv5kHZiZSfbcM2i2o-SVLYqDziLA',
     chatId: '7276129901'
   },
   thinkingSignals: [],

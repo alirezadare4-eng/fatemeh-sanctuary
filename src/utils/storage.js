@@ -1,7 +1,7 @@
 const DB_NAME = 'fatemeh_sanctuary_db';
 const DB_VERSION = 1;
 const STORE_NAME = 'sanctuary_store';
-const STATE_KEY = 'silk_state_v11';
+const STATE_KEY = 'silk_state_v12';
 
 function openDb() {
   return new Promise((resolve, reject) => {
