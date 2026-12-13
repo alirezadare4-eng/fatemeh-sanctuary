@@ -708,6 +708,7 @@ select {
 
 @media (max-width: 760px) {
   .top-header {
+    position: relative;
     padding: 10px 12px;
   }
 
@@ -716,18 +717,22 @@ select {
   }
 
   .brand-title {
-    font-size: 0.96rem;
+    font-size: 0.94rem;
   }
 
   .brand-seal {
-    width: 30px;
-    height: 30px;
-    font-size: 0.9rem;
+    width: 28px;
+    height: 28px;
+    font-size: 0.88rem;
+  }
+
+  .header-actions {
+    gap: 6px;
   }
 
   .pulse-btn {
-    padding: 6px 12px;
-    font-size: 0.76rem;
+    padding: 6px 11px;
+    font-size: 0.74rem;
     gap: 6px;
   }
 
