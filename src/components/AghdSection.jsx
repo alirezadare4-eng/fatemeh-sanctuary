@@ -557,7 +557,7 @@ export default function AghdSection({ state, onSaveSignature, onSaveSketchToGall
                   onSaveSignature(dataUrl);
                 }}
               >
-                ثبتِ امضا در پناهگاه
+                ثبتِ امضایِ عهدنامه
               </button>
               <button
                 className="btn-outline"

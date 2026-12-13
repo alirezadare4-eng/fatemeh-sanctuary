@@ -160,13 +160,13 @@ export default function App() {
           <header className="top-header">
             <div className="header-inner">
               <div className="brand-mark">
-                <div className="brand-seal" title="پناهگاهِ خصوصی">
-                  {state.profile.partnerName.slice(0, 1)}
+                <div className="brand-seal" title="جانِ دلم، فاطمه">
+                  <img src="./assets/real/heart-silhouette.jpg" alt={state.profile.partnerName} />
                 </div>
-                <div className="brand-title">پناهگاهِ {state.profile.partnerName}</div>
+                <div className="brand-title">جانِ دلم، {state.profile.partnerName}</div>
               </div>
 
-              <nav className="nav-tabs" aria-label="بخش‌های پناهگاه">
+              <nav className="nav-tabs" aria-label="بخش‌های سایت">
                 {NAV_ITEMS.map((item) => (
                   <button
                     key={item.id}
@@ -211,7 +211,7 @@ export default function App() {
                 state={state}
                 onSaveSignature={(dataUrl) => {
                   updateState((prev) => ({ ...prev, vowSignature: dataUrl }));
-                  notify(dataUrl ? 'امضایِ عهدنامه در پناهگاه ثبت شد.' : 'امضا پاک شد.');
+                  notify(dataUrl ? 'امضایِ عهدنامه با موفقیت ثبت شد.' : 'امضا پاک شد.');
                 }}
                 onSaveSketchToGallery={(item) => {
                   updateState((prev) => ({ ...prev, gallery: [item, ...prev.gallery] }));

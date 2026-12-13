@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fatemeh-sanctuary-v3';
+const CACHE_NAME = 'fatemeh-sanctuary-v4';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

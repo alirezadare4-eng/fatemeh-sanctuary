@@ -83,6 +83,7 @@ export const DEFAULT_SANCTUARY = {
     afterImage: './assets/real/adult.jpg'
   },
   gallery: [
+    { id: 'gal-heart', title: 'قلبِ من و تو', date: 'عشقِ همیشگی', note: 'سایه‌یِ دو نفره‌مان در قابِ یک قلبِ سرخ.', imageData: './assets/real/heart-silhouette.jpg' },
     { id: 'gal-1', title: 'در آینه — کنارِ هم', date: 'امروزِ ما', note: 'قابی که هر وقت می‌بینمش دلم قرص می‌شود.', imageData: './assets/real/adult.jpg' },
     { id: 'gal-2', title: 'کودکیِ علیرضا و فاطمه', date: 'روزهایِ اول', note: 'ریشه‌هایی که از خیلی وقتِ پیش به هم گره خورده بودند.', imageData: './assets/real/childhood.jpg' },
     { id: 'gal-3', title: 'نورِ طلایی', date: '۷ مهر تا ۳۰ دی', note: 'لحظه‌ای زیرِ نورِ گرمِ عصر.', imageData: './assets/real/photo_golden.jpg' },

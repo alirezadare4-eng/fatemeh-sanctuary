@@ -16,8 +16,10 @@ export default function AccessGate({ profile, onUnlock }) {
   return (
     <div className="gate-screen">
       <div className="gate-box">
-        <div className="gate-emblem">{profile.partnerName.slice(0, 1)}</div>
-        <h1>پناهگاهِ خصوصیِ {profile.partnerName}</h1>
+        <div className="gate-emblem">
+          <img src="./assets/real/heart-silhouette.jpg" alt={`قلبِ من و ${profile.partnerName}`} />
+        </div>
+        <h1>دنیایِ عاشقانه‌یِ {profile.partnerName}</h1>
         <p>این فضا فقط برای ما دو نفر ساخته شده؛ برای ورود رمزِ اختصاصی‌مان را وارد کن.</p>
 
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -36,7 +38,7 @@ export default function AccessGate({ profile, onUnlock }) {
           />
           {error && <div style={{ color: 'var(--rose)', fontSize: '0.86rem' }}>{error}</div>}
           <button type="submit" className="btn-solid">
-            ورود به پناهگاه
+            ورود به دنیایِ ما
           </button>
         </form>
       </div>

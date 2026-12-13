@@ -198,7 +198,7 @@ export default function AdminStudio({ state, onUpdateState, onClose, onNotify })
     <div className="modal-overlay" onClick={onClose}>
       <div className="modal-card" onClick={(e) => e.stopPropagation()}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 20 }}>
-          <h2 style={{ fontFamily: "'Noto Naskh Arabic', serif" }}>تنظیمات و شخصی‌سازیِ پناهگاه</h2>
+          <h2 style={{ fontFamily: "'Noto Naskh Arabic', serif" }}>تنظیمات و شخصی‌سازیِ سایت</h2>
           <button className="btn-outline" onClick={onClose}>
             بستن
           </button>
@@ -316,7 +316,7 @@ export default function AdminStudio({ state, onUpdateState, onClose, onNotify })
                   onClick={async () => {
                     const res = await sendTelegramNotification(
                       state.telegram,
-                      `اتصالِ پناهگاهِ ${state.profile.partnerName} با موفقیت برقرار شد.`
+                      `اتصالِ دنیایِ عاشقانه‌یِ ${state.profile.partnerName} با موفقیت برقرار شد.`
                     );
                     if (res.discoveredChatId) updateTelegram('chatId', res.discoveredChatId);
                     onNotify(res.ok ? 'پیامِ تست با موفقیت به تلگرام ارسال شد.' : res.reason);

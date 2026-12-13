@@ -102,6 +102,7 @@ const PEACE_ENVELOPES = [
 ];
 
 const WALLPAPER_PHOTOS = [
+  { id: 'heart', label: 'قلبِ من و تو', src: './assets/real/heart-silhouette.jpg' },
   { id: 'adult', label: 'در آینه — کنارِ هم', src: './assets/real/adult.jpg' },
   { id: 'childhood', label: 'کودکیِ علیرضا و فاطمه', src: './assets/real/childhood.jpg' },
   { id: 'golden', label: 'نورِ طلایی', src: './assets/real/photo_golden.jpg' },
