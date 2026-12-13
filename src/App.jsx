@@ -341,24 +341,7 @@ export default function App() {
                 ? Math.min(100, (audioSnap.currentTime / audioSnap.duration) * 100)
                 : 0;
             return (
-              <div
-                style={{
-                  position: 'fixed',
-                  bottom: 18,
-                  left: 20,
-                  zIndex: 45,
-                  background: 'rgba(255, 255, 255, 0.92)',
-                  backdropFilter: 'blur(18px)',
-                  border: '1px solid rgba(184, 141, 88, 0.42)',
-                  borderRadius: 999,
-                  padding: '6px 14px 6px 8px',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: 10,
-                  boxShadow: '0 14px 36px rgba(39, 26, 30, 0.14)',
-                  overflow: 'hidden'
-                }}
-              >
+              <div className="audio-dock">
                 <div
                   style={{
                     position: 'absolute',
@@ -374,37 +357,38 @@ export default function App() {
                   src={curTrack?.cover || './assets/real/adult.jpg'}
                   alt=""
                   style={{
-                    width: 34,
-                    height: 34,
+                    width: 32,
+                    height: 32,
                     borderRadius: '50%',
                     objectFit: 'cover',
                     border: '1px solid var(--brass)',
+                    flexShrink: 0,
                     animation: isDockPlaying ? 'slowVinylSpin 12s linear infinite' : 'none'
                   }}
                 />
-                <div style={{ minWidth: 96, maxWidth: 160 }}>
-                  <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--ink)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                <div style={{ flex: 1, minWidth: 70, maxWidth: 150 }}>
+                  <div style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--ink)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                     {curTrack?.title}
                   </div>
-                  <div style={{ fontSize: '0.7rem', color: 'var(--muted)' }}>{curTrack?.artist}</div>
+                  <div style={{ fontSize: '0.68rem', color: 'var(--muted)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{curTrack?.artist}</div>
                 </div>
                 <button
                   className="btn-outline"
-                  style={{ padding: '4px 10px', fontSize: '0.75rem' }}
+                  style={{ padding: '4px 9px', fontSize: '0.74rem', flexShrink: 0 }}
                   onClick={() => toggleDockAudio(dockTrackIdx - 1)}
                 >
                   قبلی
                 </button>
                 <button
                   className="btn-solid"
-                  style={{ padding: '6px 14px', fontSize: '0.8rem' }}
+                  style={{ padding: '6px 12px', fontSize: '0.78rem', flexShrink: 0 }}
                   onClick={() => toggleDockAudio(dockTrackIdx)}
                 >
                   {isDockPlaying ? 'توقف' : 'پخش'}
                 </button>
                 <button
                   className="btn-outline"
-                  style={{ padding: '4px 10px', fontSize: '0.75rem' }}
+                  style={{ padding: '4px 9px', fontSize: '0.74rem', flexShrink: 0 }}
                   onClick={() => toggleDockAudio(dockTrackIdx + 1)}
                 >
                   بعدی

@@ -677,7 +677,7 @@ export default function AghdSection({ state, onSaveSignature, onSaveSketchToGall
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
           <input
             className="field-input"
-            style={{ flex: 1, minWidth: 200 }}
+            style={{ flex: '1 1 180px', minWidth: 0 }}
             placeholder="عنوانی برایِ این دست‌نوشته بنویس..."
             value={sketchCaption}
             onChange={(e) => setSketchCaption(e.target.value)}

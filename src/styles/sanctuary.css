@@ -20,6 +20,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -27,7 +28,8 @@ body {
   background: var(--bg);
   color: var(--ink);
   line-height: 1.9;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100vw;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -195,8 +197,9 @@ select {
 /* Main Content Container */
 .main-container {
   max-width: 1140px;
+  width: 100%;
   margin: 0 auto;
-  padding: 44px 24px 90px;
+  padding: 36px 24px 110px;
 }
 
 /* Editorial Hero */
@@ -412,14 +415,21 @@ select {
 /* Grids */
 .grid-2 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 24px;
 }
 
 .grid-3 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 20px;
+}
+
+.grid-2 > *,
+.grid-3 > *,
+.panel {
+  min-width: 0;
+  max-width: 100%;
 }
 
 /* Access Gate */
@@ -607,8 +617,8 @@ select {
 
 .vinyl-platter {
   position: relative;
-  width: 220px;
-  height: 220px;
+  width: clamp(165px, 46vw, 220px);
+  height: clamp(165px, 46vw, 220px);
   border-radius: 50%;
   padding: 10px;
   background: conic-gradient(from 0deg, #ecdcc9, #b88d58, #f4e6de, #b88d58, #ecdcc9);
@@ -677,17 +687,103 @@ select {
   box-shadow: 0 32px 72px rgba(39, 26, 30, 0.22);
 }
 
-@media (max-width: 680px) {
+/* Floating Audio Dock */
+.audio-dock {
+  position: fixed;
+  bottom: 16px;
+  left: 20px;
+  z-index: 45;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(184, 141, 88, 0.42);
+  border-radius: 999px;
+  padding: 6px 14px 6px 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 14px 36px rgba(39, 26, 30, 0.14);
+  overflow: hidden;
+  max-width: calc(100vw - 24px);
+}
+
+@media (max-width: 760px) {
   .top-header {
-    padding: 12px 14px;
+    padding: 10px 12px;
+  }
+
+  .header-inner {
+    gap: 8px;
+  }
+
+  .brand-title {
+    font-size: 0.96rem;
+  }
+
+  .brand-seal {
+    width: 30px;
+    height: 30px;
+    font-size: 0.9rem;
+  }
+
+  .pulse-btn {
+    padding: 6px 12px;
+    font-size: 0.76rem;
+    gap: 6px;
+  }
+
+  .nav-tabs {
+    order: 3;
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+    gap: 6px;
+  }
+
+  .nav-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .panel {
-    padding: 22px 16px;
+    padding: 18px 14px;
     border-radius: 18px;
+    margin-bottom: 18px;
+  }
+
+  .panel-title {
+    font-size: 1.18rem;
   }
 
   .main-container {
-    padding: 26px 14px 70px;
+    padding: 18px 12px 115px;
+  }
+
+  .app-footer {
+    padding: 20px 14px 100px;
+  }
+
+  .audio-dock {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    max-width: none;
+    justify-content: space-between;
+    padding: 6px 10px;
+    gap: 6px;
   }
 }
