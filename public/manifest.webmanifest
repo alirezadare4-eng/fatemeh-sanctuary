@@ -1,0 +1,20 @@
+{
+  "name": "پناهگاهِ خصوصیِ فاطمه",
+  "short_name": "فاطمه",
+  "description": "فضایِ خصوصی و سینماییِ خاطرات، صداها و قول‌هایِ ما",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070508",
+  "theme_color": "#070508",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
